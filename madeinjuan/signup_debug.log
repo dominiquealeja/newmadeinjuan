@@ -1,0 +1,41 @@
+[2025-10-19 08:26:26] SignupForm: session written check - save_path=C:\xampp\tmp file=C:\xampp\tmp\sess_r5n00gbc9d5ep9rm4ubrtmg2i7 exists=yes size=91
+[2025-10-19 10:43:23] REQ_METHOD=GET RAW=
+[2025-10-19 10:44:57] REQ_METHOD=GET RAW=
+[2025-10-19 10:44:57] _POST=array (
+)
+[2025-10-19 10:47:44] REQ_METHOD=POST RAW=first-name=cvb&last-name=mmnb&email=domaleja123asd%40gmail.com&password=domale123456asds&confirm-password=domale123456asds
+[2025-10-19 10:47:44] _POST=array (
+  'first-name' => 'cvb',
+  'last-name' => 'mmnb',
+  'email' => 'domaleja123asd@gmail.com',
+  'password' => 'domale123456asds',
+  'confirm-password' => 'domale123456asds',
+)
+[2025-10-19 10:47:44] SignupForm: execute failed - (1062) Duplicate entry 'domaleja123asd@gmail.com' for key 'email'
+[2025-10-19 10:48:11] REQ_METHOD=POST RAW=first-name=asda&last-name=asdmmmmmmm&email=domaleja123asd%40gmail.com&password=domale123456asd&confirm-password=domale123456asd
+[2025-10-19 10:48:11] _POST=array (
+  'first-name' => 'asda',
+  'last-name' => 'asdmmmmmmm',
+  'email' => 'domaleja123asd@gmail.com',
+  'password' => 'domale123456asd',
+  'confirm-password' => 'domale123456asd',
+)
+[2025-10-19 10:48:11] SignupForm: execute failed - (1062) Duplicate entry 'domaleja123asd@gmail.com' for key 'email'
+[2025-10-19 10:48:38] REQ_METHOD=POST RAW=first-name=asaasdds&last-name=mncmnv&email=domsdaaleja123asd%40gmail.com&password=domale123456asdx&confirm-password=domale123456asdx
+[2025-10-19 10:48:38] _POST=array (
+  'first-name' => 'asaasdds',
+  'last-name' => 'mncmnv',
+  'email' => 'domsdaaleja123asd@gmail.com',
+  'password' => 'domale123456asdx',
+  'confirm-password' => 'domale123456asdx',
+)
+[2025-10-19 10:48:38] SignupForm: session written check - save_path=C:\xampp\tmp file=C:\xampp\tmp\sess_ljbjacrmjjijh4mbqmkse1po20 exists=yes size=115
+[2025-10-19 10:49:17] REQ_METHOD=POST RAW=first-name=Fllsdf&last-name=asdbvx&email=domsdaaleja123322asd%40gmail.com&password=domale123456asdx1&confirm-password=domale123456asdx1
+[2025-10-19 10:49:17] _POST=array (
+  'first-name' => 'Fllsdf',
+  'last-name' => 'asdbvx',
+  'email' => 'domsdaaleja123322asd@gmail.com',
+  'password' => 'domale123456asdx1',
+  'confirm-password' => 'domale123456asdx1',
+)
+[2025-10-19 10:49:17] SignupForm: session written check - save_path=C:\xampp\tmp file=C:\xampp\tmp\sess_ljbjacrmjjijh4mbqmkse1po20 exists=yes size=116

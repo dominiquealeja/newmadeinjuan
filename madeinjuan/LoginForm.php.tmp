@@ -1,0 +1,4 @@
+<?php
+// Temporary LoginForm replacement for validation
+phpinfo();
+?>
